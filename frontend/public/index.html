@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Name Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Name Manager</h1>
+
+        <p class="subtitle">Add and manage names using Flask Backend</p>
+
+        <div class="input-section">
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Enter your name"
+            >
+
+            <button id="addButton">Add Name</button>
+
+        </div>
+
+        <p id="message"></p>
+
+        <div class="names-section">
+
+            <h2>Added Names</h2>
+
+            <ul id="namesList">
+                <li class="empty">Loading names...</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
